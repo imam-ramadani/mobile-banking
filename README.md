@@ -141,25 +141,3 @@ Password should be hashed (e.g., BCrypt)
 
 Imam Ramadani
 Fullstack Developer (Java Spring Boot & React Native)
-
-
----
-
-# 🎯 Tips (Important for Interview)
-
-When you show this project, say:
-
-- “This is a fullstack mobile banking app with JWT authentication”
-- “Frontend communicates via REST API using Axios”
-- “Backend uses layered architecture (Controller → Service → Repository)”
-- “H2 is used for lightweight testing”
-
----
-
-If you want next upgrade:
-- add Swagger docs
-- add refresh token
-- make UI more “banking-like”
-- dockerize full project
-
-Just tell me 👍
